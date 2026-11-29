@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T17:28+00:00",
+  "actualizado": "2026-11-29T01:56+00:00",
   "temas": [
     {
       "id": "vivienda",
@@ -8244,6 +8244,62 @@
   ],
   "noticias": [
     {
+      "titulo": "«Es el momento»: Feijóo llega al 29N tras una campaña sin errores y el PP movilizado al máximo",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/momento-feijoo-llega-29n-tras-campana-errores-20261129021930-nt.html",
+      "fecha": "2026-11-29T01:19+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Vox, ante unas elecciones «existenciales»: «La carpeta de los ministerios está guardada»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/vox-ante-elecciones-existenciales-carpeta-ministerios-guardada-20261129021739-nt.html",
+      "fecha": "2026-11-29T01:18+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Frente Amplio encara el 29N con optimismo pese a su despegue tardío a final de campaña",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/frente-amplio-encara-29n-optimismo-pese-despegue-20261129021721-nt.html",
+      "fecha": "2026-11-29T01:17+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Detenida en Jaca una joven por dar un puñetazo a una concejal de Vox al grito de «fascista»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/aragon/detenida-jaca-joven-dar-punetazo-concejal-vox-20261128144305-nt.html",
+      "fecha": "2026-11-29T00:04+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El voto obrero enfrenta al PSOE con Bildu, su socio más fiel, por el último escaño de Vizcaya",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b131021efa05d7d8b45b5.html",
+      "fecha": "2026-11-28T23:01+00:00",
+      "partidos": [
+        "psoe",
+        "bildu"
+      ]
+    },
+    {
+      "titulo": "El PP denuncia al PSOE en Valencia por difundir propaganda en la jornada de reflexión",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/comunidad-valenciana/pp-denuncia-psoe-valencia-difundir-propaganda-jornada-20261128222224-nt.html",
+      "fecha": "2026-11-28T21:22+00:00",
+      "partidos": [
+        "pp",
+        "psoe"
+      ]
+    },
+    {
       "titulo": "Pedro Sánchez practica ciclismo de montaña junto a su mujer, Begoña Gómez, en la jornada de reflexión",
       "medio": "20minutos",
       "url": "https://www.20minutos.es/nacional/pedro-sanchez-practica-ciclismo-montana-junto-su-mujer-begona-gomez-jornada-reflexion_7067059_0.html",
@@ -8610,6 +8666,16 @@
       ]
     },
     {
+      "titulo": "Antonio vota a Vox y Menty al PSOE, la pareja de la España polarizada: \"Ahí tienes la puerta y si quieres te vas\"",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/2026/11/27/6b09b874e4d4d8fb548b4587.html",
+      "fecha": "2026-11-27T21:44+00:00",
+      "partidos": [
+        "psoe",
+        "vox"
+      ]
+    },
+    {
       "titulo": "La izquierda cierra la campaña ilusionada por la \"remontada\" con PP y Vox seguros de poder gobernar pese a los patinazos",
       "medio": "elDiario.es",
       "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
@@ -8635,6 +8701,16 @@
       "fecha": "2026-11-27T21:27+00:00",
       "partidos": [
         "sumar"
+      ]
+    },
+    {
+      "titulo": "Abascal cierra su campaña con una traca de insultos y descalificaciones contra Pedro Sánchez",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-27/abascal-cierra-su-campana-con-una-traca-de-insultos-y-descalificaciones-contra-pedro-sanchez.html",
+      "fecha": "2026-11-27T21:21+00:00",
+      "partidos": [
+        "psoe",
+        "vox"
       ]
     },
     {
@@ -11003,83 +11079,6 @@
       "partidos": [
         "psoe",
         "vox"
-      ]
-    },
-    {
-      "titulo": "Feijóo repite esquema para el debate a cuatro: test de estrés, muchos papeles y mismo equipo",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/feijoo-repite-esquema-debate-cuatro-test-estres-20261126023934-nt.html",
-      "fecha": "2026-11-26T01:39+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "El PSOE lleva en sus listas a una nacionalizada sin derecho a voto",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/psoe-lleva-listas-nacionalizada-derecho-voto-20261126022635-nt.html",
-      "fecha": "2026-11-26T01:39+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Sánchez mantendrá el tono presidencial e intentará retratar a Feijóo con Abascal",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/sanchez-mantendra-tono-presidencial-intentara-retratar-feijoo-20261126022246-nt.html",
-      "fecha": "2026-11-26T01:23+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Colau intentará enmendar a Sánchez en el debate a cuatro y «desmentir» a Feijóo con datos",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/colau-intentara-enmendar-sanchez-debate-cuatro-desmentir-20261126022239-nt.html",
-      "fecha": "2026-11-26T01:22+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Hermetismo total en Vox sobre la estrategia para el debate de un Abascal sin actos desde el lunes",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/hermetismo-total-vox-sobre-estrategia-abascal-actos-20261126022220-nt.html",
-      "fecha": "2026-11-26T01:22+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Bono acusa al PP de pagar con dinero público a periodistas para difundir mentiras sobre dirigentes socialistas",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/castilla-la-mancha/bono-acusa-pp-pagar-dinero-publico-periodistas-20261126002408-nt.html",
-      "fecha": "2026-11-25T23:24+00:00",
-      "partidos": [
-        "pp",
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Urtasun y Rufián acusan de “racismo” a PP y Vox, que defienden un giro en gestión migratoria",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693514/urtasun-rufian-acusan-racismo-pp-vox-defienden-giro-gestion-migratoria.html",
-      "fecha": "2026-11-25T23:08+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Colau va al debate a cuatro al choque con Feijóo y a marcar diferencias con Sánchez",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/26/6b072582fdddff89748b4579.html",
-      "fecha": "2026-11-25T23:02+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
       ]
     }
   ],
