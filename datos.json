@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T13:52+00:00",
+  "actualizado": "2026-11-29T17:38+00:00",
   "temas": [
     {
       "id": "vivienda",
@@ -8244,6 +8244,168 @@
   ],
   "noticias": [
     {
+      "titulo": "Qué estudios tiene Santiago Abascal y en qué trabajó antes de ser político: «Mi padre era un pequeño comerciante y me he criado en su empresa»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/estudios-santiago-abascal-trabajo-politico-padre-pequeno-comerciante-20261129181500-nt.html",
+      "fecha": "2026-11-29T17:23+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Qué estudios tiene Feijóo y en qué trabajó antes de ser político: «No sé inglés, pero sé gobernar»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/estudios-feijoo-trabajo-politico-ingles-gobernar-20261129162132-nt.html",
+      "fecha": "2026-11-29T17:23+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Preguntan a Felipe González si ha votado finalmente al PSOE en las elecciones y esta es su respuesta: «Que se vayan con Bildu»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/preguntan-felipe-gonzalez-votado-finalmente-psoe-elecciones-20261129175035-nt.html",
+      "fecha": "2026-11-29T17:20+00:00",
+      "partidos": [
+        "psoe",
+        "bildu"
+      ]
+    },
+    {
+      "titulo": "Qué estudios tiene Pedro Sánchez y en qué trabajó antes de ser político: «Yo sufrí el paro en dos ocasiones»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/estudios-pedro-sanchez-trabajo-politico-sufri-paro-20261129171500-nt.html",
+      "fecha": "2026-11-29T17:14+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El patrimonio inmobiliario de Pedro Sánchez: dos viviendas, dos plazas de aparcamiento y 6.622 euros anuales por alquilar inmuebles",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/patrimonio-inmobiliario-pedro-sanchez-dos-viviendas-dos-20261129180000-nt.html",
+      "fecha": "2026-11-29T17:00+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "Vox alerta de sobres con papeletas del PSOE y de la desaparición de las de su candidatura en un colegio de Toledo",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/vox-alerta-sobres-papeletas-psoe-desaparicion-vox-20261129173437-nt.html",
+      "fecha": "2026-11-29T16:41+00:00",
+      "partidos": [
+        "psoe",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Polémica entre Frente Amplio y Frente Obrero por las papeletas en los colegios electorales del 29N",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/polemica-entre-frente-amplio-frente-obrero-por-las-papeletas-los-colegios-electorales-29n_7067259_0.html",
+      "fecha": "2026-11-29T16:21+00:00",
+      "partidos": [
+        "sumar",
+        "fo"
+      ]
+    },
+    {
+      "titulo": "Estos fueron los resultados y los votos de Podemos en las últimas elecciones generales en España",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/resultados-votos-podemos-ultimas-elecciones-generales-espana-20261129170000-nt.html",
+      "fecha": "2026-11-29T16:00+00:00",
+      "partidos": [
+        "podemos"
+      ]
+    },
+    {
+      "titulo": "Ada Colau, sobre su infancia: «Se tuvo que malvender la casa y hubo meses que no llegábamos a final de mes»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/cataluna/ada-colau-sobre-infancia-malvender-casa-meses-20261129170000-nt.html",
+      "fecha": "2026-11-29T16:00+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Frente Amplio o Frente Obrero: la confusión de papeletas que se cuela en la jornada del 29-N",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/frente-amplio-frente-obrero-confusion-papeletas-29n-1hms_4475080/",
+      "fecha": "2026-11-29T16:00+00:00",
+      "partidos": [
+        "sumar",
+        "fo"
+      ]
+    },
+    {
+      "titulo": "Programa electoral de Vox para el 29N: de la prioridad nacional o la inmigración a los impuestos, consulta las 115 medidas",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/programa-electoral-vox-29n-consulta-115-medidas-impuestos-inmigracion-prioridad-nacional_7060601_0.html",
+      "fecha": "2026-11-29T16:00+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Este es el ganador de las elecciones generales del 29N en España según las últimas encuestas: resultados de PP, PSOE, Vox, Frente Amplio y resto de partidos hoy",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/ganador-elecciones-generales-29n-espana-segun-ultimas-20261129050000-nt.html",
+      "fecha": "2026-11-29T15:56+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "El presidente de la mesa electoral de Feijóo le llama \"Anotop at\" tras revisar su DNI: así ha sido la simpática respuesta del líder del PP",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/presidente-mesa-electoral-feijoo-le-llama-anotop-at-tras-revisar-su-dni-asi-ha-sido-simpatica-respuesta-lider-pp_7067253_0.html",
+      "fecha": "2026-11-29T15:40+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Tapan unos carteles escolares sobre diputadas de la República de un colegio de Castellón tras las quejas de PP y Vox",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/comunitat-valenciana/politica/tapan-carteles-escolares-diputadas-republica-colegio-castellon-quejas-pp-vox_1_13703025.html",
+      "fecha": "2026-11-29T15:36+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El chef José Andrés: «Es momento de no repartir votos, un Partido Popular fuerte es lo mejor para España. Feijóo se merece el apoyo para mostrar lo que puede hacer»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/chef-jose-andres-pronuncia-sobre-feijoo-pp-20261129160306-nt.html",
+      "fecha": "2026-11-29T15:33+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El apoderado del Frente Amplio sospechosamente solícito, un altercado provocado por un simpatizante del PP y colas para votar en Vallecas: \"El obrero tiene que votar bien\"",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/espana/2026/11/29/6b0c3f28e4d4d8de5b8b456e.html",
+      "fecha": "2026-11-29T15:17+00:00",
+      "partidos": [
+        "pp",
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Consulta el programa electoral de Frente Amplio para el 29N: jornada de 32 horas, jubilación a los 65 y 200 € mensuales por hijo",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/programa-electoral-frente-amplio-29n-jornada-32-horas-jubilacion-65-200-mensuales-hijo_7061653_0.html",
+      "fecha": "2026-11-29T15:00+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
       "titulo": "Elecciones generales en España, en directo: datos de participación, votaciones, jornada electoral 19N y última hora de Feijóo, Sánchez, Abascal, Rufián, Colau y el resto de candidatos",
       "medio": "ABC",
       "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
@@ -8286,6 +8448,15 @@
       "medio": "ABC",
       "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
       "fecha": "2026-11-29T12:33+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PP denuncia ante la Junta Electoral una supuesta orden policial para retirar votos en cinco mesas de Toledo",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-pp-denuncia-junta-electoral-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo-20261129133202.html",
+      "fecha": "2026-11-29T12:32+00:00",
       "partidos": [
         "pp"
       ]
@@ -10900,178 +11071,6 @@
       "fecha": "2026-11-26T14:08+00:00",
       "partidos": [
         "pp"
-      ]
-    },
-    {
-      "titulo": "El alcalde de Alicante demanda al portavoz de Compromís por sus acusaciones en 'Les Naus'",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/alcalde-alicante-demanda-portavoz-compromis-acusaciones-naus-20261126140822-nt.html",
-      "fecha": "2026-11-26T14:01+00:00",
-      "partidos": [
-        "compromis"
-      ]
-    },
-    {
-      "titulo": "Un sobrino de Felipe González rechaza declarar ante el juez Vilaplana por el desvío millonario al Plan Linares del PSOE",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/andalucia/sobrino-felipe-gonzalez-guarda-silencio-ante-juez-20261126131453-nts.html",
-      "fecha": "2026-11-26T13:54+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Elecciones generales 29-N, en directo | Última hora del debate a cuatro entre Feijóo, Sánchez, Abascal y Colau, y la campaña electoral",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693699/elecciones-generales-29n-campana-electoral-debate-a-cuatro-rtve-ultima-hora-hoy-en-directo.html",
-      "fecha": "2026-11-26T13:50+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Chueca denuncia que el PSOE local también blanquea a Bildu y le impide condenar la agresión a Echeverría",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/aragon/chueca-denuncia-psoe-local-blanquea-bildu-impide-20261126143200-nt.html",
-      "fecha": "2026-11-26T13:36+00:00",
-      "partidos": [
-        "psoe",
-        "bildu"
-      ]
-    },
-    {
-      "titulo": "\"90 minutos con el PSOE son molto longo\": unos penaltis con Javier Guardiola, portavoz socialista en Madrid",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/espana/2026/11/26/6b06dc28fc6c83cb3b8b459c.html",
-      "fecha": "2026-11-26T13:14+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Óscar Puente abre la puerta a su irrupción en el cierre de campaña del PSOE en Madrid",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/26/6b081d28fdddffa1368b457e.html",
-      "fecha": "2026-11-26T13:10+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Núñez asegura que Feijóo blindará la PAC con financiación suficiente y sin renunciar a sus dos pilares",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/castilla-la-mancha/nunez-asegura-feijoo-blindara-pac-financiacion-suficiente-20261126140737-nt.html",
-      "fecha": "2026-11-26T13:07+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Ernesto Samper: “Si gana la derecha, Vox devorará al PP en menos de un año”",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/2026-11-26/ernesto-samper-si-gana-la-derecha-vox-devorara-al-pp-en-menos-de-un-ano.html",
-      "fecha": "2026-11-26T12:55+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "La Diputación Permanente convalida sus últimos cinco decretos antes del 29N entre críticas de la oposición y la ausencia de Vox",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/diputacion-permanente-convalida-sus-ultimos-cinco-decretos-antes-29n-entre-criticas-oposicion-ausencia-vox_7066199_0.html",
-      "fecha": "2026-11-26T12:53+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Nuevo episodio de hostigamiento contra el PP en Gipuzkoa: insultan y abuchean a Jon Echeverría en la Universidad del País Vasco",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/local/paisvasco/20261126/11694006/nuevo-episodio-hostigamiento-pp-gipuzkoa-insultan-abuchean-jon-echeverria-universidad-pais-vasco.html",
-      "fecha": "2026-11-26T12:04+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "La Junta Electoral ordena retirar las banderolas electorales del PP en Palma por 'monopolizar' las farolas de la ciudad",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/illes-balears/politica/junta-electoral-ordena-retirar-banderolas-electorales-pp-palma-monopolizar-farolas-ciudad_1_13695223.html",
-      "fecha": "2026-11-26T11:49+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "PP y Vox ponen de ejemplo el pacto valenciano a las puertas del 29-N: \"El Gobierno del cambio ha valido la pena\"",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/comunidad-valenciana/2026/11/26/6b07ff7de85ece933c8b4579.html",
-      "fecha": "2026-11-26T11:36+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "El PP de Zaragoza veta una obra de teatro para jóvenes sobre una maestra republicana por no ser \"neutral\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/aragon/cultura/pp-zaragoza-veta-obra-teatral-jovenes-acerca-maestra-republicana-no-considerarla-neutral_1_13695054.html",
-      "fecha": "2026-11-26T11:30+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Una magistrada propone juzgar a un concejal del PP por agredir al delegado del Gobierno en Cantabria en plena precampaña",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/2026-11-26/una-magistrada-propone-juzgar-a-un-concejal-del-pp-por-agredir-al-delegado-del-gobierno-en-cantabria-en-plena-precampana.html",
-      "fecha": "2026-11-26T11:27+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Feijóo se muestra como un político “honrado” frente al “guapo” Sánchez y el “fuerte” Abascal",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693908/feijoo-muestra-politico-honrado-frente-guapo-sanchez-fuerte-abascal.html",
-      "fecha": "2026-11-26T10:49+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Horario del debate a cuatro entre Pedro Sánchez, Feijóo, Abascal y Ada Colau, y dónde ver en directo online y por televisión",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/horario-debate-cuatro-sanchez-feijoo-abascal-colau-donde-ver-online-television_7065628_0.html",
-      "fecha": "2026-11-26T10:37+00:00",
-      "partidos": [
-        "pp",
-        "psoe",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Así será el debate a cuatro de hoy: casi dos horas, lo abrirá Colau y lo cerrará Feijóo",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693408/asi-sera-debate-cuatro-hoy-dos-horas-abrira-colau-cerrara-feijoo.html",
-      "fecha": "2026-11-26T09:44+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Vox decide ausentarse de la Diputación Permanente acusando a Sánchez de tratar de \"comprar votos\" a tres días del 29N",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/vox-decide-ausentarse-diputacion-permanente-acusando-sanchez-tratar-comprar-votos-tres-dias-29n_7066020_0.html",
-      "fecha": "2026-11-26T09:21+00:00",
-      "partidos": [
-        "vox"
       ]
     }
   ],
