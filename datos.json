@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T01:56+00:00",
+  "actualizado": "2026-11-29T13:52+00:00",
   "temas": [
     {
       "id": "vivienda",
@@ -8244,6 +8244,201 @@
   ],
   "noticias": [
     {
+      "titulo": "Elecciones generales en España, en directo: datos de participación, votaciones, jornada electoral 19N y última hora de Feijóo, Sánchez, Abascal, Rufián, Colau y el resto de candidatos",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
+      "fecha": "2026-11-29T13:24+00:00",
+      "partidos": [
+        "pp",
+        "vox",
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "David Moreno (Vox) llama a una movilización masiva para lograr un cambio de rumbo en España",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/talavera/david-moreno-vox-llama-movilizacion-masiva-lograr-20261129135440-nt.html",
+      "fecha": "2026-11-29T12:54+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PP denuncia ante la Junta Electoral Central una supuesta orden policial para retirar votos de cinco mesas de Toledo",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/castilla-la-mancha/politica/pp-denuncia-junta-electoral-central-supuesta-orden-policial-retirar-votos-cinco-mesas-toledo_1_13702754.html",
+      "fecha": "2026-11-29T12:41+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PP denuncia ante la JEC una \"supuesta\" orden policial para retirar votos en Toledo y exige explicaciones a Interior",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/pp-jec-orden-policial-retirar-votos-toledo_4475023/",
+      "fecha": "2026-11-29T12:37+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PP denuncia ante la Junta Electoral Central una supuesta orden policial para retirar votos en dos colegios de Toledo",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pp-denuncia-ante-junta-electoral-central-supuesta-20261129131715-nt.html",
+      "fecha": "2026-11-29T12:33+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "De la “participación histórica” de Sánchez a los “motivos para la inquietud” de Abascal: así han votado los principales candidatos",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/participacion-historica-sanchez-motivos-inquietud-abascal-han-votado-principales-candidatos_1_13702143.html",
+      "fecha": "2026-11-29T12:21+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/cataluna/colau-pide-mujeres-calladas-llama-catalanes-parar-20261129113901-nt.html",
+      "fecha": "2026-11-29T12:10+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Estos fueron los resultados y los votos de Abascal y Vox en las últimas elecciones generales en España",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/resultados-votos-abascal-vox-ultimas-elecciones-generales-20261129120000-nt.html",
+      "fecha": "2026-11-29T12:06+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Abascal anima a los españoles a votar de forma \"masiva\" para que \"no haya que arrepentirse mañana\"",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/santiago-abascal-anima-votar-masivamente-1tps_4474994/",
+      "fecha": "2026-11-29T11:17+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Abascal pide una \"participación masiva que evite trampas\" y llama \"a los que no creen en el sistema para que no voten por ellos\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/abascal-pide-una-participacion-masiva-que-evite-trampas-llama-los-que-no-creen-sistema-para-que-no-voten-por-ellos_7067192_0.html",
+      "fecha": "2026-11-29T11:17+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Colau dice que las mujeres no van a estar \"calladitas\" este 29N al haber \"mucho en juego\"",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/ada-colau-elecciones-mujeres-protagonistas-1tna-1tps_4474992/",
+      "fecha": "2026-11-29T11:16+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Feijóo pide votar sin miedo: \"Soy un demócrata y confío en el sistema de mi país\"",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/feijoo-vota-elecciones-espana-1tps_4474993/",
+      "fecha": "2026-11-29T11:16+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Ada Colau vota y hace un llamamiento a la \"Cataluña antifascista\": \"Fue decisiva en las elecciones de 2023\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/ada-colau-vota-hace-un-llamamiento-cataluna-antifascista-fue-decisiva-las-elecciones-2023_7067186_0.html",
+      "fecha": "2026-11-29T10:40+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Feijóo acude a votar y anima a hacerlo \"sin miedo\": \"Esta noche España va a tomar una decisión inapelable que todos deben aceptar\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/feijoo-acude-votar-anima-hacerlo-sin-miedo-esta-noche-espana-va-tomar-una-decision-inapelable-que-todos-deben-aceptar_7067174_0.html",
+      "fecha": "2026-11-29T10:08+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Almeida llama a votar en \"el día más importante de la democracia\" y pasará la jornada del 29N con Feijóo y su familia",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/almeida-llama-votar-dia-mas-importante-democracia-pasara-jornada-29n-con-feijoo-su-familia_7067169_0.html",
+      "fecha": "2026-11-29T09:43+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "A qué se dedicaba Santiago Abascal antes de entrar en política: sus estudios y trayectoria",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/que-dedicaba-santiago-abascal-antes-vox-trabajo-estudios_5158779_0.html",
+      "fecha": "2026-11-29T09:00+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Así han votado los candidatos: Sánchez el más madrugador; Feijóo, “sin miedo”",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696198/asi-han-votado-candidatos-pedro-sanchez-mas-madrugador.html",
+      "fecha": "2026-11-29T08:38+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Dónde vota hoy cada candidato: Pedro Sánchez, Alberto Núñez Feijóo, Irene Montero, Ada Colau y Santiago Abascal",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/donde-vota-hoy-cada-candidato-pedro-sanchez-alberto-nunez-feijoo-irene-montero-ada-colau-santiago-abascal_7064610_0.html",
+      "fecha": "2026-11-29T07:00+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Quién es Alvise Pérez y a qué se dedicaba antes de fundar Se Acabó La Fiesta",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-29/alvise-perez-que-dedicaba-antes-fundar-acabo-fiesta_4461513/",
+      "fecha": "2026-11-29T06:09+00:00",
+      "partidos": [
+        "salf"
+      ]
+    },
+    {
+      "titulo": "Sánchez y Feijóo: sólo hay sitio para uno",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11695872/sanchez-feijoo-solo-hay-sitio.html",
+      "fecha": "2026-11-29T05:00+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
+      "fecha": "2026-11-29T04:30+00:00",
+      "partidos": [
+        "pp",
+        "psoe"
+      ]
+    },
+    {
       "titulo": "«Es el momento»: Feijóo llega al 29N tras una campaña sin errores y el PP movilizado al máximo",
       "medio": "ABC",
       "url": "https://www.abc.es/espana/momento-feijoo-llega-29n-tras-campana-errores-20261129021930-nt.html",
@@ -10876,208 +11071,6 @@
       "url": "https://www.20minutos.es/nacional/vox-decide-ausentarse-diputacion-permanente-acusando-sanchez-tratar-comprar-votos-tres-dias-29n_7066020_0.html",
       "fecha": "2026-11-26T09:21+00:00",
       "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Vox planta a la Diputación Permanente del Congreso a tres días de las elecciones",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693811/vox-planta-diputacion-permanente-congreso-tres-dias-elecciones.html",
-      "fecha": "2026-11-26T09:18+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "La jueza envía a juicio por atentado a la autoridad al concejal del PP acusado de agredir al delegado del Gobierno en Cantabria",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/cantabria/jueza-ve-indicios-delito-autoridad-concejal-pp-dirigio-forma-airada-delegado-gobierno-cantabria_1_13694596.html",
-      "fecha": "2026-11-26T09:14+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Un concejal del PP de El Puerto de Santa María pide apartar una concentración del 25N para hacer un ensayo de Navidad",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/andalucia/cadiz/concejal-pp-puerto-santa-maria-pide-apartar-concentracion-25n-ensayo-navidad_1_13694445.html",
-      "fecha": "2026-11-26T09:11+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Vox no acude a la Diputación Permanente y acusa a Sánchez de tratar de \"comprar votos\" a tres días del 29N",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-vox-no-acude-diputacion-permanente-acusa-sanchez-tratar-comprar-votos-tres-dias-29n-20261126100615.html",
-      "fecha": "2026-11-26T09:06+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Manuela Carmena, Alberto Garzón y excargos de Podemos como Bescansa y Ramón Espinar piden votar a Frente Amplio",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-manuela-carmena-alberto-garzon-excargos-podemos-bescansa-ramon-espinar-piden-votar-frente-amplio-20261126094619.html",
-      "fecha": "2026-11-26T08:46+00:00",
-      "partidos": [
-        "sumar",
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "Excargos de Podemos y sus alianzas como Carmena, Bescansa y Espinar apoyan a Frente Amplio",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693793/excargos-alianzas-carmena-bescansa-espinar-apoyan-frente-amplio.html",
-      "fecha": "2026-11-26T08:41+00:00",
-      "partidos": [
-        "sumar",
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "Feijóo culpa a Ester Muñoz por el famoso lapsus de \"Anotop at\" en su entrevista con Plex: \"Me tocó la pierna\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/rastreador/feijoo-culpa-ester-munoz-famoso-lapsus-anotop-at-entrevista-plex-toco-pierna_132_13694406.html",
-      "fecha": "2026-11-26T08:17+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Colau promete \"firmeza\" con Abascal y Feijóo y avanza que hablará de violencia machista en el debate a cuatro",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-colau-promete-firmeza-abascal-feijoo-avanza-hablara-violencia-machista-debate-cuatro-20261126091635.html",
-      "fecha": "2026-11-26T08:16+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "La candidata de Vox por Huesca se lía al responder sobre la política energética del partido: \"Plantas... ¿cómo se llama eso?\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/aragon/politica/candidata-vox-huesca-lia-responder-politica-energetica-partido-plantas-llama_1_13694290.html",
-      "fecha": "2026-11-26T07:48+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Carmena, Bescansa, Tania Sánchez y otros exdirigentes de Podemos y su entorno piden el voto para el Frente Amplio",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/carmena-bescansa-tania-sanchez-exdirigentes-entorno-piden-voto-frente-amplio_1_13694266.html",
-      "fecha": "2026-11-26T07:35+00:00",
-      "partidos": [
-        "sumar",
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "Carmena, Bescansa, Garzón y 75 cargos del primer Podemos y sus confluencias piden el voto para el Frente Amplio apelando a los que se ilusionaron en aquellos años",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/26/6b078c79fc6c8331038b4596.html",
-      "fecha": "2026-11-26T07:01+00:00",
-      "partidos": [
-        "sumar",
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "Feijóo da su opinión sobre el caso Negreira: “Es grave y hay que investigarlo hasta el final”",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693700/feijoo-da-opinion-sobre-caso-negreira-grave-hay-investigarlo-final.html",
-      "fecha": "2026-11-26T06:00+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "El PSPV-PSOE pide a la jueza que impute a Pradas en la causa por la filtración de un audio reservado de Aemet en la dana",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/comunitat-valenciana/pspv-psoe-pide-jueza-impute-pradas-causa-filtracion-audio-reservado-aemet-dana_1_13692632.html",
-      "fecha": "2026-11-26T05:01+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Puigdemont regresará a Catalunya sin aclarar su futuro pero deja algunas pistas",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693457/puigdemont-regresara-catalunya-aclarar-futuro-deja-pistas.html",
-      "fecha": "2026-11-26T05:00+00:00",
-      "partidos": [
-        "junts"
-      ]
-    },
-    {
-      "titulo": "Ernest Urtasun: “Nos jugamos un Gobierno con motor Vox o con motor Frente Amplio”",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693300/ernest-urtasun-jugamos-gobierno-motor-vox-motor-frente-amplio.html",
-      "fecha": "2026-11-26T05:00+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez, Feijóo, Abascal y Colau afrontan un debate clave para la definición de los dos bloques ante el 29-N",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/sanchez-feijoo-abascal-y-colau-afrontan-un-debate-clave-para-la-definicion-de-los-dos-bloques-ante-el-29-n.html",
-      "fecha": "2026-11-26T04:30+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "José Ignacio García, ‘Er Gafa’, carga con el peso de una campaña distinta para llevar a Adelante Andalucía al Congreso",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/er-gafa-carga-con-el-peso-de-una-campana-distinta-para-llevar-a-adelante-andalucia-al-congreso.html",
-      "fecha": "2026-11-26T04:30+00:00",
-      "partidos": [
-        "adelante"
-      ]
-    },
-    {
-      "titulo": "PP y Vox confluyen el 25-N en las Corts: Menos campañas y más protección policial a mujeres",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/local/valencia/20261126/11693103/pp-vox-confluyen-25-n-corts-campanas-mas-proteccion-policial-mujeres.html",
-      "fecha": "2026-11-26T04:30+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "El debate definitivo: Sánchez, Feijóo, Abascal y Colau se enfrentan a tres días de un 29N que puede cambiar el rumbo político de España",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/debate-definitivo-sanchez-feijoo-abascal-colau-se-enfrentan-tres-dias-un-29n-que-puede-cambiar-rumbo-politico-espana_7065783_0.html",
-      "fecha": "2026-11-26T04:00+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "¿Puede votar Puigdemont este domingo 29-N? Existe un modo para que pueda hacerlo... y le caduca hoy",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/puede-votar-puigdemont-este-domingo-29-n-existe-un-modo-para-que-pueda-hacerlo-le-caduca-este-jueves_7065515_0.html",
-      "fecha": "2026-11-26T04:00+00:00",
-      "partidos": [
-        "junts"
-      ]
-    },
-    {
-      "titulo": "Alfonso Rodríguez Gómez de Celis (PSOE): \"Nos jugamos seguir avanzando o retroceder, tener a Cuerpo de vicepresidente o a Abascal\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/elecciones-generales/alfonso-rodriguez-gomez-celis-psoe-nos-jugamos-seguir-avanzando-retroceder-tener-cuerpo-vicepresidente-abascal_7064802_0.html",
-      "fecha": "2026-11-26T04:00+00:00",
-      "partidos": [
-        "psoe",
         "vox"
       ]
     }
