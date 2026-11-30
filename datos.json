@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T17:38+00:00",
+  "actualizado": "2026-11-30T02:35+00:00",
   "temas": [
     {
       "id": "vivienda",
@@ -8244,6 +8244,1011 @@
   ],
   "noticias": [
     {
+      "titulo": "España tumba la corrupción del sanchismo a las puertas de la imputación del PSOE",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/espana-tumba-corrupcion-sanchismo-puertas-imputacion-psoe-20261128230526-nt.html",
+      "fecha": "2026-11-30T02:06+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "Sánchez aguanta a costa de hundir a sus socios de Frente Amplio",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/sanchez-aguanta-costa-hundir-socios-frente-amplio-20261129231334-nt.html",
+      "fecha": "2026-11-30T01:59+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Feijóo abre un nuevo ciclo político con el mandato de regenerar España",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/feijoo-abre-nuevo-ciclo-politico-mandato-regenerar-20261129010118-nt.html",
+      "fecha": "2026-11-30T01:55+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "La hora de Feijóo, Abascal, Page... y de más gente",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/jose-antonio-perez-hora-feijoo-abascal-page-gente-20261130011917-nt.html",
+      "fecha": "2026-11-30T01:45+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Colau sucumbe ante Sánchez, que fagocita al Frente Amplio y lo condena a la irrelevancia",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/colau-sucumbe-ante-sanchez-fagocita-frente-amplio-20261129234644-nt.html",
+      "fecha": "2026-11-30T01:41+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Vox crece hasta los 52 escaños y será decisivo para desalojar a Sánchez, pero no logra su gran expectativa",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/vox-crece-escanos-llave-desalojar-sanchez-moncloa-20261129213827-nt.html",
+      "fecha": "2026-11-30T01:36+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Los jóvenes celebran el cambio en Génova: «Solo hemos vivido el socialismo»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/madrid/genova-desbordada-despide-era-sanchez-solo-vivido-20261129235302-nt.html",
+      "fecha": "2026-11-30T01:29+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Abascal, el león que ya no asusta",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/abascal-leon-asusta-20261130011105-nt.html",
+      "fecha": "2026-11-30T01:29+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Feijóo: el desafío final del político que vino de la aldea",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/galicia/desafio-final-politico-vino-aldea-20261129010717-nt.html",
+      "fecha": "2026-11-30T01:28+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "fecha": "2026-11-30T01:11+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Génova baila al ritmo de 'Callaíta' y Feijóo celebra su mudanza a La Moncloa: «No os voy a fallar»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/comparecencia-feijoo-20261129234835-nt.html",
+      "fecha": "2026-11-30T01:00+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+      "fecha": "2026-11-30T00:53+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PP y Vox logran una holgada mayoría absoluta en el Senado",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-pp-y-vox-mantienen-el-control-del-senado.html",
+      "fecha": "2026-11-30T00:53+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Irene Montero deja la política con un ridículo 1% en Madrid en la noche mágica de Adelante Andalucía, escisión de Podemos",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c72e1e85eceb27d8b4589.html",
+      "fecha": "2026-11-30T00:48+00:00",
+      "partidos": [
+        "podemos",
+        "adelante"
+      ]
+    },
+    {
+      "titulo": "PP y Vox logran una mayoría absoluta de 186 escaños para desalojar a Sánchez del poder",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/pp-vox-superan-mayoria-absoluta-escrutado-20261129213327-nt.html",
+      "fecha": "2026-11-30T00:41+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Gabriel Rufián, candidato de ERC: \"Seríamos extraterrestres si celebramos demasiado lo que está pasando esta noche\"",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-30/gabriel-rufian-extraterrestres-celebramos-elecciones_4475337/",
+      "fecha": "2026-11-30T00:40+00:00",
+      "partidos": [
+        "erc"
+      ]
+    },
+    {
+      "titulo": "López Miras cumple con la profecía de Feijóo y celebra con júbilo su éxito en Murcia: \"Hoy empezamos a reconstruir España\"",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0cbff4fc6c83610c8b4599.html",
+      "fecha": "2026-11-30T00:39+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-conquista-moncloa-haciendo-valer-perfil-gestor-13-anos-presidente-galicia-20261130013526.html",
+      "fecha": "2026-11-30T00:35+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Sémper aparece en el balcón de Génova con una calcamonía en el cuello de 'Feij00'",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/semper-aparece-balcon-genova-calcamonia-cuello-feij00-20261130012949-nt.html",
+      "fecha": "2026-11-30T00:29+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Abascal, exultante tras su resultado en las elecciones: «¡Misión cumplida! ¡Se va porque le hemos echado todos juntos!»",
+      "medio": "ABC",
+      "url": "https://www.abc.es/espana/abascal-exultante-tras-resultado-elecciones-mision-cumplida-20261129231806-nt.html",
+      "fecha": "2026-11-30T00:19+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PP arrasa en el Senado de la mano de Vox pero sin aplastar a la izquierda",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696492/pp-arrasa-senado-mano-vox-aplastar-izquierda.html",
+      "fecha": "2026-11-30T00:15+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PSC resiste en Catalunya con 15 diputados, pero no frena la subida del PP, mientras ERC se dispara con el 'efecto' Rufián",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/cataluna/barcelona/psc-resiste-catalunya-con-15-diputados-pero-no-frena-subida-pp-mientras-erc-se-dispara_7067292_0.html",
+      "fecha": "2026-11-30T00:05+00:00",
+      "partidos": [
+        "pp",
+        "erc"
+      ]
+    },
+    {
+      "titulo": "El ‘efecto Albiol’ suma nueve diputados a la victoria del PP",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696487/efecto-albiol-suma-nueve-diputados-victoria-pp.html",
+      "fecha": "2026-11-30T00:04+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Compromís-Front Valencia logra tres escaños y asegura que irá al Congreso a \"defender a los valencianos de la mayoría del odio\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/compromis-front-valencia-logra-tres-escanos-asegura-que-ira-congreso-defender-los-valencianos-mayoria-odio_7067370_0.html",
+      "fecha": "2026-11-29T23:54+00:00",
+      "partidos": [
+        "compromis"
+      ]
+    },
+    {
+      "titulo": "Feijóo logra la victoria y podrá gobernar en su segundo intento",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696486/feijoo-logra-victoria-millon-votos-mas-podra-gobernar-segundo-intento.html",
+      "fecha": "2026-11-29T23:52+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PP revalida su mayoría absoluta clara en el Senado",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c747c21efa0267e8b4570.html",
+      "fecha": "2026-11-29T23:47+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
+      "fecha": "2026-11-29T23:45+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/fracasos-29n-democracia-21-iustitia-europa-pasando-irene-montero-alvise-perez_1_13698119.html",
+      "fecha": "2026-11-29T23:44+00:00",
+      "partidos": [
+        "salf"
+      ]
+    },
+    {
+      "titulo": "El batacazo del Frente Amplio les deja con solo tres diputados catalanes",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696480/batacazo-frente-amplio-elecciones-generales-29n-tres-diputados-catalunya.html",
+      "fecha": "2026-11-29T23:40+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "El PP revalida su mayoría absoluta en el Senado sin llegar a los tres quintos para controlar el Constitucional",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/pp-revalida-mayoria-absoluta-senado-llegar-tres-quintos-controlar-constitucional_1_13703299.html",
+      "fecha": "2026-11-29T23:39+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "La broma de Feijóo desde el balcón de Génova tras ganar las elecciones: \"De esta campaña se rodará una serie y se llamará... ¡Anotop At!\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/feijoo-se-dirige-entre-risas-los-jovenes-tras-ganar-las-elecciones-sobre-esta-campana-se-va-rodar-una-serie-se-llamara-anotop-at_7067365_0.html",
+      "fecha": "2026-11-29T23:39+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Vox logra ser determinante en la gobernabilidad de España y marcar a Feijóo",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696454/vox-logra-determinante-gobernabilidad-espana-marcar-feijoo.html",
+      "fecha": "2026-11-29T23:34+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
+      "fecha": "2026-11-29T23:31+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Sánchez transmite ánimo al PSOE tras la derrota electoral: “Este final será un nuevo principio”",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696475/sanchez-transmite-animo-psoe-derrota-electoral-final-sera-nuevo-principio.html",
+      "fecha": "2026-11-29T23:31+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El PP amplía su mayoría absoluta en el Senado ante una unión de izquierdas que no logra mejorar su resultado",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/pp-amplia-su-mayoria-absoluta-senado-ante-una-union-izquierdas-que-no-logra-mejorar-su-resultado_7067368_0.html",
+      "fecha": "2026-11-29T23:31+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Perfil | Pedro Sánchez, ¿el último baile del jugador eterno?",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
+      "fecha": "2026-11-29T23:26+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El BNG celebra tener \"más fuerza\" en el Congreso, pero muestra su \"preocupación\" por la \"involución\" de un Gobierno PP-Vox",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/bng-celebra-tener-mas-fuerza-congreso-pero-muestra-su-preocupacion-por-involucion-un-gobierno-pp-vox_7067367_0.html",
+      "fecha": "2026-11-29T23:23+00:00",
+      "partidos": [
+        "pp",
+        "vox",
+        "bng"
+      ]
+    },
+    {
+      "titulo": "El PSOE vuelve a ser segunda fuerza, pierde cinco escaños y se queda lejos de la remontada",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-vuelve-ser-segunda-fuerza-pierde-cinco-escanos-queda-lejos-remontada-20261130002316.html",
+      "fecha": "2026-11-29T23:23+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El BNG revive la época dorada de Beiras y triplica su fuerza en el Congreso, pero no logra resquebrajar el feudo de Feijóo",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0ca83bfc6c8342078b4571.html",
+      "fecha": "2026-11-29T23:21+00:00",
+      "partidos": [
+        "pp",
+        "bng"
+      ]
+    },
+    {
+      "titulo": "Feijóo promete \"gestión, seriedad y trabajo\" y dice que buscará gobernar para \"todos\": \"No os vamos a fallar\"",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-feijoo-promete-gestion-seriedad-trabajo-intentar-gobernar-todos-no-os-vamos-fallar-20261130001923.html",
+      "fecha": "2026-11-29T23:19+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "La participación récord de Madrid impulsa a Feijóo y apuntala la ventaja de Ayuso y Almeida de cara a las municipales y autonómicas",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c7219e85ecefe518b458d.html",
+      "fecha": "2026-11-29T23:18+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PSOE descarrila",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696469/psoe-descarrila.html",
+      "fecha": "2026-11-29T23:17+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "La noche que Sánchez dejó de bailar en Ferraz",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c779dfc6c83bf3b8b457d.html",
+      "fecha": "2026-11-29T23:15+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "Los partidos que estarán en el Congreso además de PSOE, PP, Vox y Frente Amplio: así quedan los escaños tras el resultado de las elecciones",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-30/partidos-minoritarios-escanos-congreso-1qrt_4475321/",
+      "fecha": "2026-11-29T23:15+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox",
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "El Frente Amplio se hunde 18 escaños y la izquierda estatal se descompone devorado por los partidos periféricos",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0cb165e4d4d806198b4577.html",
+      "fecha": "2026-11-29T23:14+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "El PP se mantiene como primera fuerza en Valencia pese a la dana y un Vox al alza mientras la izquierda retrocede",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c7181e85ece320b8b4591.html",
+      "fecha": "2026-11-29T23:14+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Un \"mal resultado sin paliativos\" golpea al PNV de Aitor Esteban que pierde dos diputados y su grupo parlamentario",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6f07fc6c83e3348b458e.html",
+      "fecha": "2026-11-29T23:13+00:00",
+      "partidos": [
+        "pnv"
+      ]
+    },
+    {
+      "titulo": "Abascal se atribuye el mérito de echar a Sánchez al recuperar los 52 diputados de 2019",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
+      "fecha": "2026-11-29T23:11+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Nogueras se estrella, ¿gana Puigdemont?",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696467/nogueras-estrella-gana-puigdemont.html",
+      "fecha": "2026-11-29T23:11+00:00",
+      "partidos": [
+        "junts"
+      ]
+    },
+    {
+      "titulo": "El Frente Amplio se hunde y pierde dos tercios de su representación",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696465/frente-amplio-hunde-elecciones-colau-pierde-dos-tercios-representacion.html",
+      "fecha": "2026-11-29T23:11+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Vox crece tres escaños y se consolida como cuarta fuerza en Catalunya",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696460/vox-crece-tres-escanos-situa-cuarta-fuerza-catalunya.html",
+      "fecha": "2026-11-29T23:03+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Santiago Abascal, candidato de VOX a las elecciones generales del 29-N: \"Misión cumplida, se va porque le hemos echado todos juntos\"",
+      "medio": "El Confidencial",
+      "url": "https://www.elconfidencial.com/espana/2026-11-30/santiago-abascal-candidato-vox-elecciones-generales_4475238/",
+      "fecha": "2026-11-29T23:03+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El BNG iguala su mejor resultado histórico en el Congreso y obtiene tres escaños",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/galicia/bng-iguala-mejor-resultado-historico-congreso-obtiene-tres-escanos_1_13703840.html",
+      "fecha": "2026-11-29T23:01+00:00",
+      "partidos": [
+        "bng"
+      ]
+    },
+    {
+      "titulo": "Melodrama y fin de ciclo en Ferraz",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261130/11696461/melodrama-ciclo-ferraz.html",
+      "fecha": "2026-11-29T23:01+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "EH Bildu hace de frente amplio, pulveriza récords y supera los 500.000 votos: \"Frente a su invierno, la primavera vasca\"",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/euskadi/eh-bildu-frente-amplio-pulveriza-records-supera-500-000-votos-frente-invierno-primavera-vasca_1_13703422.html",
+      "fecha": "2026-11-29T22:59+00:00",
+      "partidos": [
+        "bildu"
+      ]
+    },
+    {
+      "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
+      "fecha": "2026-11-29T22:59+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Del fenómeno fan de Rufián a la irrupción de Adelante Andalucía",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/del-fenomeno-fan-de-rufian-a-la-irrupcion-de-adelante-andalucia.html",
+      "fecha": "2026-11-29T22:57+00:00",
+      "partidos": [
+        "adelante"
+      ]
+    },
+    {
+      "titulo": "Abascal crece hasta los 52 escaños y será clave para gobernar junto al PP",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
+      "fecha": "2026-11-29T22:57+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Feijóo celebra la victoria en la multitudinaria fiesta de Génova: \"No os vamos a fallar y haremos lo que nos hemos comprometido\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/feijoo-celebra-victoria-multitudinaria-fiesta-genova-no-os-vamos-fallar-haremos-que-nos-hemos-comprometido_7067360_0.html",
+      "fecha": "2026-11-29T22:54+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Un Rufián “sin nada a celebrar” dispara a ERC hasta los 11 escaños y logra ser cuarta fuerza en el Congreso",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696421/rufian-celebrar-dispara-erc-11-escanos-logra-cuarta-fuerza-congreso.html",
+      "fecha": "2026-11-29T22:48+00:00",
+      "partidos": [
+        "erc"
+      ]
+    },
+    {
+      "titulo": "La paradoja de Ceuta y Melilla: el PSOE crece en la primera y gana en la segunda pese a la entrada masiva en la frontera con Marruecos",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/paradoja-ceuta-melilla-psoe-crece-primera-gana-segunda-pese-entrada-masiva-frontera-con-marruecos_7067325_0.html",
+      "fecha": "2026-11-29T22:48+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El PSOE empieza la travesía del desierto con o sin Sánchez",
+      "medio": "El País",
+      "url": "https://elpais.com/opinion/2026-11-29/el-psoe-empieza-la-travesia-del-desierto-con-o-sin-sanchez.html",
+      "fecha": "2026-11-29T22:47+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El PP de Juanma Moreno logra, esta vez sí, el pleno al ocho y se reivindica como \"motor del cambio\"",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c72a6e85ece8b158b4589.html",
+      "fecha": "2026-11-29T22:47+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Junts cosecha el peor resultado de su espacio político en unas generales y deja de ser decisivo",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696443/junts-cosecha-peor-resultado-espacio-politico-elecciones-generales.html",
+      "fecha": "2026-11-29T22:45+00:00",
+      "partidos": [
+        "junts"
+      ]
+    },
+    {
+      "titulo": "Feijóo se cobra la revancha contra Sánchez pero necesitará a Vox para gobernar: \"No os vamos a fallar\"",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-feijoo-cobra-revancha-contra-sanchez-segundo-asalto-necesitara-vox-gobernar-20261129234337.html",
+      "fecha": "2026-11-29T22:43+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PSC gana en 49 de las 50 principales ciudades catalanas pero ERC y PP recortan distancias",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696449/psc-gana-49-50-principales-ciudades-catalanas-erc-pp-recortan-distancias.html",
+      "fecha": "2026-11-29T22:42+00:00",
+      "partidos": [
+        "pp",
+        "erc"
+      ]
+    },
+    {
+      "titulo": "La coalición UPN-PP suma dos diputados, ¿cómo se computan en el recuento final?",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/local/navarra/20261129/11696450/coalicion-upn-pp-suma-dos-diputados-como-computan-recuento-final.html",
+      "fecha": "2026-11-29T22:39+00:00",
+      "partidos": [
+        "pp",
+        "upn"
+      ]
+    },
+    {
+      "titulo": "Ada Colau, después de los resultados de Frente Amplio: \"Las izquierdas no hemos sido capaces de responder\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/ada-colau-despues-los-resultados-frente-amplio-izquierda-no-suma_7067362_0.html",
+      "fecha": "2026-11-29T22:39+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "Abascal, tras el escrutinio del 29N: \"¡Misión cumplida, se va, se va, se va!\"",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-abascal-escrutinio-29n-mision-cumplida-va-20261129233907.html",
+      "fecha": "2026-11-29T22:39+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Podemos toca fondo e Irene Montero abandona la política institucional",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696446/irene-montero-anuncia-abandona-politica-institucional.html",
+      "fecha": "2026-11-29T22:37+00:00",
+      "partidos": [
+        "podemos"
+      ]
+    },
+    {
+      "titulo": "Irene Montero abandonará la política y su escaño en la Eurocámara tras el batacazo de Podemos este 29N: \"Seguiré militando\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/irene-montero-tras-batacazo-podemos-este-29n-abandonare-politica-institucional_7067359_0.html",
+      "fecha": "2026-11-29T22:35+00:00",
+      "partidos": [
+        "podemos"
+      ]
+    },
+    {
+      "titulo": "Sin fiesta en ERC a pesar de los buenos resultados de Rufián: \"El problema son las izquierdas españolas, no es opinable\"",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/catalunya/fiesta-erc-pesar-buenos-resultados-rufian-problema-son-izquierdas-espanolas-no-opinable_1_13703488.html",
+      "fecha": "2026-11-29T22:34+00:00",
+      "partidos": [
+        "erc"
+      ]
+    },
+    {
+      "titulo": "El PP conquista el feudo socialista de Sevilla, Vox crece y el andalucismo vuelve al Congreso",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696445/pp-conquista-feudo-socialista-sevilla-vox-crece-andalucismo-vuelve-congreso.html",
+      "fecha": "2026-11-29T22:33+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El Frente Amplio y sus aliados se hunden y pierden más de la mitad de los escaños de Sumar: \"Nos ha faltado tiempo\"",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/frente-amplio-aliados-pierden-mitad-diputados-sumar_1_13703390.html",
+      "fecha": "2026-11-29T22:31+00:00",
+      "partidos": [
+        "sumar"
+      ]
+    },
+    {
+      "titulo": "De Aznar a Abascal: la derecha que se nos viene encima",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/opinion/zona-critica/aznar-abascal-derecha-viene_129_13703792.html",
+      "fecha": "2026-11-29T22:30+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "La calle de Génova estalla en éxtasis entre banderas de España, un muñeco de ‘Anotop at’ y música: “Ella es callaítaaa”",
+      "medio": "El País",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-calle-de-genova-estalla-en-extasis-entre-banderas-de-espana-un-muneco-de-anotop-at-y-musica-ella-es-callaitaaa.html",
+      "fecha": "2026-11-29T22:29+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Abascal celebra eufórico el resultado de Vox y haber logrado \"vencer\" a Sánchez: \"Misión cumplida, se va porque lo hemos echado\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/abascal-celebra-euforico-resultado-vox-como-tercera-fuerza-mision-cumplida-se-va-porque-le-hemos-echado_7067340_0.html",
+      "fecha": "2026-11-29T22:25+00:00",
+      "partidos": [
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PP tiñe Andalucía de azul ante un PSOE que se desangra y pierde por primera vez en unas generales en la provincia de Sevilla",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/elecciones-generales/pp-tine-andalucia-azul-ante-un-psoe-que-se-desangra-pierde-por-primera-vez-unas-generales-provincia-sevilla_7067356_0.html",
+      "fecha": "2026-11-29T22:24+00:00",
+      "partidos": [
+        "pp",
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "Resultados elecciones generales 2026 en España, ganador, escrutinio y reacciones: el PP gana y gobernará con Vox con mayoría absoluta",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+      "fecha": "2026-11-29T22:16+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Arnaldo Otegi celebra los resultados de Bildu: \"Somos la fuerza más votada de Euskal Herria\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/arnaldo-otegi-celebra-los-resultados-bildu-somos-fuerza-mas-votada-euskal-herria_7067344_0.html",
+      "fecha": "2026-11-29T22:16+00:00",
+      "partidos": [
+        "bildu"
+      ]
+    },
+    {
+      "titulo": "Quiénes son los cuatro diputados de Adelante Andalucía que llegan al Congreso",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/andalucia/son-cuatro-diputados-adelante-andalucia-llegan-congreso_1_13694588.html",
+      "fecha": "2026-11-29T22:11+00:00",
+      "partidos": [
+        "adelante"
+      ]
+    },
+    {
+      "titulo": "Pedro Sánchez pierde el Gobierno y evita aclarar si dimitirá: \"Este final también será un nuevo principio\"",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/pedro-sanchez-pierde-ocho-anos-gobierno-queda-aire-liderazgo-psoe_1_13703562.html",
+      "fecha": "2026-11-29T22:09+00:00",
+      "partidos": [
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "Adelante Andalucía: \"El andalucismo entra en el Congreso para defenderse de cada ataque de la derecha y la ultraderecha\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/adelante-andalucia-andalucismo-entra-congreso-para-defender-cada-ataque-derecha-ultraderecha_7067350_0.html",
+      "fecha": "2026-11-29T22:08+00:00",
+      "partidos": [
+        "adelante"
+      ]
+    },
+    {
+      "titulo": "Batacazo de Podemos, que desaparece del Congreso once años después de su llegada: apenas 86.000 votos este 29N",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/batacazo-podemos-desaparece-congreso-once-anos-despues-apenas-votos_7067347_0.html",
+      "fecha": "2026-11-29T22:04+00:00",
+      "partidos": [
+        "podemos"
+      ]
+    },
+    {
+      "titulo": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
+      "fecha": "2026-11-29T22:00+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Un PP eufórico celebra el triunfo de Feijóo en las elecciones",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/pp-euforico-celebra-triunfo-feijoo-elecciones_1_13703568.html",
+      "fecha": "2026-11-29T22:00+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox, el PSOE retrocede y su izquierda se desploma",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-pp-gana-elecciones-suma-mayoria-absoluta-vox-psoe-retrocede-izquierda-estatal-desploma-20261129225713.html",
+      "fecha": "2026-11-29T21:57+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "El PSOE y EH Bildu ganan terreno en Euskadi y el PNV cae a su mínimo histórico",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696391/psoe-eh-bildu-ganan-terreno-euskadi-pnv-cae-minimo-historico.html",
+      "fecha": "2026-11-29T21:56+00:00",
+      "partidos": [
+        "psoe",
+        "bildu",
+        "pnv"
+      ]
+    },
+    {
+      "titulo": "Sánchez llama a Feijóo para felicitarle y reconocer su victoria en las elecciones",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/sanchez-llama-feijoo-para-felicitarle-reconocer-su-victoria_7067346_0.html",
+      "fecha": "2026-11-29T21:56+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "La zona dana de Valencia mantiene su fidelidad al PP, como en 2023, y refuerza el auge de Vox",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/local/valencia/20261129/11696426/zona-dana-valencia-mantiene-fidelidad-pp-2023-refuerza-auge-vox.html",
+      "fecha": "2026-11-29T21:55+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Vox cumple su objetivo: aumenta 19 escaños, hasta los 52, y sumará con el PP para desalojar a Sánchez",
+      "medio": "Europa Press",
+      "url": "https://www.europapress.es/nacional/noticia-av-vox-cumple-objetivo-aumenta-19-escanos-52-sumara-pp-desalojar-sanchez-20261129225310.html",
+      "fecha": "2026-11-29T21:53+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "PP y Vox se hacen con cinco de los ocho escaños en juego en Baleares y el PSOE pierde uno",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696423/pp-vox-cinco-ocho-escanos-juego-baleares-psoe-pierde.html",
+      "fecha": "2026-11-29T21:51+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Alvise fracasa en sus primeras elecciones generales y se queda fuera del Congreso",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/alvise-fracasa-primeras-elecciones-generales-queda-fuera-congreso_1_13688340.html",
+      "fecha": "2026-11-29T21:50+00:00",
+      "partidos": [
+        "salf"
+      ]
+    },
+    {
+      "titulo": "Alberto Núñez Feijóo, la templanza que llegó con la bruma",
+      "medio": "El Mundo",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c66e6e4d4d8d8228b457b.html",
+      "fecha": "2026-11-29T21:43+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "El naufragio del PNV: el peor resultado desde tiempos de Alfonso XIII en el Congreso y cero escaños en el Senado",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/euskadi/naufragio-pnv-peor-resultado-tiempos-alfonso-xiii-congreso-cero-escanos-senado_1_13703090.html",
+      "fecha": "2026-11-29T21:40+00:00",
+      "partidos": [
+        "pnv"
+      ]
+    },
+    {
+      "titulo": "El CIS electoral de Tezanos vuelve a fallar y choca de bruces con el resultado del 29N: dio ganador al PSOE y dejó al PP en 100 escaños",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/cis-electoral-tezanos-vuelve-fallar-choca-bruces-resultado-29n-dio-ganador-psoe-dejo-pp-escanos_7067339_0.html",
+      "fecha": "2026-11-29T21:38+00:00",
+      "partidos": [
+        "pp",
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El PSOE pierde hasta seis puntos en Adamuz y Urda mientras el PP gana en los dos pueblos marcados por la tragedia ferroviaria",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/psoe-pierde-hasta-seis-puntos-adamuz-urda-mientras-pp-gana-los-dos-pueblos-marcados-por-tragedia-ferroviaria_7067326_0.html",
+      "fecha": "2026-11-29T21:34+00:00",
+      "partidos": [
+        "pp",
+        "psoe"
+      ]
+    },
+    {
+      "titulo": "El voto en Urda tras la tragedia ferroviaria: el PP gana, Vox sube y no hay castigo para el PSOE",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/castilla-la-mancha/politica/voto-urda-tragedia-ferroviaria-pp-gana-vox-sube-no-hay-castigo-psoe_1_13703648.html",
+      "fecha": "2026-11-29T21:32+00:00",
+      "partidos": [
+        "pp",
+        "psoe",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Aitor Esteban achaca a la polarización el naufragio del PNV, por primera vez sin grupo propio: \"Ya avisamos de la mayoría PP-Vox\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/nacional/aitor-esteban-achaca-polarizacion-los-malos-resultados-pnv-ya-advertimos-que-venia-un-gobierno-mayoria-pp-vox_7067341_0.html",
+      "fecha": "2026-11-29T21:31+00:00",
+      "partidos": [
+        "pp",
+        "vox",
+        "pnv"
+      ]
+    },
+    {
+      "titulo": "Adelante Andalucía irrumpe en el Congreso con cuatro diputados tras rentabilizar la caída de la izquierda tradicional",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/andalucia/adelante-andalucia-rentabiliza-caida-izquierda-tradicional-e-irrumpe-congreso-cuatro-diputados_1_13703140.html",
+      "fecha": "2026-11-29T21:27+00:00",
+      "partidos": [
+        "adelante"
+      ]
+    },
+    {
+      "titulo": "Rufián anticipa un \"reto mayúsculo\" ante un gobierno de PP y Vox: \"Es una mala noticia para la democracia\"",
+      "medio": "20minutos",
+      "url": "https://www.20minutos.es/cataluna/barcelona/rufian-anticipa-un-reto-mayusculo-ante-un-gobierno-pp-vox-evita-celebrar-subida-erc-seriamos-extraterrestres_7067335_0.html",
+      "fecha": "2026-11-29T21:14+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Feijóo podrá gobernar con Abascal al sumar 184 escaños, con más del 99% del voto escrutado",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696413/resultados-elecciones-generales-sanchez-feijoo-escrutinio.html",
+      "fecha": "2026-11-29T20:23+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "Compromís-Front Valenciá pierde un diputado, que gana a Vox, y se queda sin grupo propio en el Congreso",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/comunitat-valenciana/politica/compromis-front-valencia-acaricia-grupo-propio-congreso-primeros-sondeos_1_13703195.html",
+      "fecha": "2026-11-29T19:55+00:00",
+      "partidos": [
+        "vox",
+        "compromis"
+      ]
+    },
+    {
+      "titulo": "La calculadora de pactos: qué apoyos necesitan Sánchez y Feijóo para lograr la investidura tras las elecciones de 2026",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/calculadora-pactos-apoyos-necesitan-sanchez-feijoo-lograr-investidura-elecciones-2026_1_13695793.html",
+      "fecha": "2026-11-29T19:23+00:00",
+      "partidos": [
+        "pp"
+      ]
+    },
+    {
+      "titulo": "Herido un apoderado del BNG tras una discusión en un colegio electoral de Mondariz-Balneario",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11696389/herido-apoderado-bng-elecciones.html",
+      "fecha": "2026-11-29T19:07+00:00",
+      "partidos": [
+        "bng"
+      ]
+    },
+    {
+      "titulo": "Feijóo ganaría las elecciones generales pero necesitaría a Vox para gobernar, según los sondeos",
+      "medio": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/politica/20261129/11695309/resultados-sondeos-elecciones-generales-feijoo-sanchez.html",
+      "fecha": "2026-11-29T19:00+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
+      "titulo": "La movilización histórica de los musulmanes de Ceuta obliga a reponer urnas en la periferia: \"Nos da miedo que gobiernen PP y Vox\"",
+      "medio": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/movilizacion-historica-musulmanes-ceuta-obliga-poner-urnas-colegios-da-miedo-gobierno-pp-vox_1_13703139.html",
+      "fecha": "2026-11-29T18:38+00:00",
+      "partidos": [
+        "pp",
+        "vox"
+      ]
+    },
+    {
       "titulo": "Qué estudios tiene Santiago Abascal y en qué trabajó antes de ser político: «Mi padre era un pequeño comerciante y me he criado en su empresa»",
       "medio": "ABC",
       "url": "https://www.abc.es/espana/estudios-santiago-abascal-trabajo-politico-padre-pequeno-comerciante-20261129181500-nt.html",
@@ -10050,1027 +11055,6 @@
       "fecha": "2026-11-27T01:42+00:00",
       "partidos": [
         "psoe"
-      ]
-    },
-    {
-      "titulo": "Abascal: «Vox sigue pensando que el Estado autonómico en un fracaso. Pero estamos en el realismo político»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/abascal-vox-sigue-pensando-estado-autonomico-fracaso-20261127015506-nt.html",
-      "fecha": "2026-11-27T01:28+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Otegi busca votos para Bildu entre vecinos de Patxi López y el lendakari Pradales",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/pais-vasco/otegi-busca-votos-bildu-vecinos-patxi-lopez-20261125022300-nt.html",
-      "fecha": "2026-11-27T01:23+00:00",
-      "partidos": [
-        "bildu"
-      ]
-    },
-    {
-      "titulo": "Feijóo y Abascal: no me chilles que no te veo",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/jose-antonio-perez-feijoo-abascal-chilles-veo-20261127014801-nt.html",
-      "fecha": "2026-11-27T01:18+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Sánchez se refugia detrás de Colau para tratar de salir vivo del debate",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/sanchez-refugia-detras-colau-tratar-salir-vivo-20261126000344-nt.html",
-      "fecha": "2026-11-27T01:12+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Feijóo se afianza tras el debate a cuatro",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/feijoo-afianza-tras-debate-cuatro-20261126000519-nt.html",
-      "fecha": "2026-11-27T01:12+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "PP y Vox consolidan su alternativa contra Sánchez a tres días de las elecciones",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/pp-vox-consolidan-alternativa-sanchez-tres-dias-20261126000318-nt.html",
-      "fecha": "2026-11-27T01:11+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Abascal: «La primera medida será la recuperación total de Ceuta. Se ha pisoteado la dignidad nacional»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/abascal-primera-medida-recuperacion-total-absoluta-ceuta-20261127015512-nt.html",
-      "fecha": "2026-11-27T01:07+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "El sprint de Feijóo contra Abascal",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694546/sprint-feijoo-abascal.html",
-      "fecha": "2026-11-27T01:02+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Del 'buitre' es Sánchez a la «banda de guarros» al «calladita» de Feijóo a Colau: los momentos más tensos del debate",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/buitre-sanchez-banda-guarros-bofetadas-feijoo-momentos-20261126225219-nt.html",
-      "fecha": "2026-11-27T00:50+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez no logra explicar su gestión ni su corrupción ante un Feijóo que promete «auditar su saqueo»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/sanchez-logra-explicar-gestion-corrupcion-ante-feijoo-20261127014701-nt.html",
-      "fecha": "2026-11-27T00:47+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "El minuto de descuento del Frente Amplio",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/opinion/zona-critica/minuto-descuento-frente-amplio_129_13692456.html",
-      "fecha": "2026-11-27T00:46+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "El PP gallego sigue buscando el voto exterior pese a la postura de Génova contra la ley de nietos",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/galicia/pp-gallego-sigue-buscando-voto-exterior-pese-postura-genova-ley-nietos_1_13677890.html",
-      "fecha": "2026-11-27T00:46+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "La puerta giratoria entre el PP y la patronal: más de 70 cargos populares han trabajado para la CEOE",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/puerta-giratoria-pp-patronal-70-cargos-populares-han-trabajado-ceoe_1_13695993.html",
-      "fecha": "2026-11-27T00:46+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Ada Colau se abraza a Sánchez en el debate para «reeditar el Gobierno de coalición»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/ada-colau-20261126215946-nt.html",
-      "fecha": "2026-11-27T00:43+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal encuentra en la corrupción su principal baza en un debate de reproches desde la izquierda",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/abascal-encuentra-corrupcion-principal-baza-debate-reproches-20261126000113-nt.html",
-      "fecha": "2026-11-27T00:42+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Feijóo se enreda en la polémica tras su “calladita” y Ada Colau responde: “Las mujeres no vamos a estar calladitas”",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-enreda-polemica-calladita-referirse-ada-colau-mujeres-no-calladitas_1_13697743.html",
-      "fecha": "2026-11-27T00:25+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Ganador debate a cuatro entre Feijóo, Abascal, Sánchez y Colau, en directo: reacciones y últimas noticias de las elecciones generales 29N hoy",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/debate-elecciones-generales-directo-pedro-sanchez-feijoo-20261126201502-di.html",
-      "fecha": "2026-11-27T00:24+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "De la mili de Sánchez al \"usted calladita\" de Feijóo a Colau: los mejores vídeos del debate a cuatro",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/mili-sanchez-calladita-feijoo-colau-mejores-videos-debate-cuatro_1_13697638.html",
-      "fecha": "2026-11-27T00:22+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez y Colau se lanzan en tándem contra “los bulos y recortes” de PP y Vox mientras Feijóo y Abascal se ignoran",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/sanchez-colau-lanzan-tandem-bulos-recortes-pp-vox-feijoo-abascal-ignoran_1_13697623.html",
-      "fecha": "2026-11-27T00:21+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Ada Colau brilla en el debate y se abre un hueco en la campaña por no quedarse \"calladita\" contra la violencia de género",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/27/6b08c04621efa0bc688b45a7.html",
-      "fecha": "2026-11-27T00:12+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Frente Amplio celebra el desempeño de Colau: “Salimos con más fuerza y con más ganas que nunca de llegar al domingo”",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/frente-amplio-celebra-el-desempeno-de-colau-salimos-con-mas-fuerza-y-con-mas-ganas-que-nunca-de-llegar-al-domingo.html",
-      "fecha": "2026-11-27T00:08+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Feijóo salva el debate en medio del fuego cruzado contra su alianza con Abascal",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/feijoo-salva-el-debate-en-medio-del-fuego-cruzado-contra-su-alianza-con-abascal.html",
-      "fecha": "2026-11-27T00:07+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Sánchez y Feijóo mantienen su pulso con un Abascal duro y una Colau incisiva",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/sanchez-feijoo-mantienen-su-pulso-con-un-abascal-duro-una-colau-incisiva_7066464_0.html",
-      "fecha": "2026-11-27T00:06+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Del «usted calladita» al «mucha hipocresía y pocas casas»: las frases más destacadas de Feijóo en el debate a cuatro",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/legislatura-vivienda-imposible-pizza-luna-rossa-frases-20261126230402-nt.html",
-      "fecha": "2026-11-27T00:00+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Feijóo pide el voto por el relevo en su minuto de oro del debate: \"El domingo voten con memoria y voten esperanza, porque el cambio es necesario\"",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/feijoo-voto-relevo-memoria-1qrt_4473791/",
-      "fecha": "2026-11-26T23:57+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "El tándem Sánchez-Colau contrarresta la ofensiva de Feijóo y Abascal en el debate a cuatro",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694443/debate-trincheras-refuerza-division-izquierda-derecha-santiago.html",
-      "fecha": "2026-11-26T23:55+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "La izquierda retuerce el \"usted calladita\" de Feijóo a Colau: vea el vídeo completo",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/ada-colau-feijoo-calladita-manipulacion-1qrt_4473786/",
-      "fecha": "2026-11-26T23:54+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Feijóo combina críticas con propuestas",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694441/feijoo-combina-criticas-propuestas.html",
-      "fecha": "2026-11-26T23:50+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "La mili de Sánchez, la solidaridad de Colau, el anuncio de Feijóo y otras frases del debate a cuatro",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11693954/frases-debate-cuatro-sanchez-feijoo-abascal-colau.html",
-      "fecha": "2026-11-26T23:49+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez saca la mili en el debate y el PSOE difunde una foto: \"Van de patriotas y de los tres, el único que la ha hecho he sido yo\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/sanchez-saca-mili-debate-frente-feijoo-abascal-van-patriotas-los-tres-unico-que-ha-hecho-he-sido-yo_7066478_0.html",
-      "fecha": "2026-11-26T23:49+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Abascal acusa a Sánchez de ser el «candidato marroquí» y agita la crisis de Ceuta",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/abascal-acusa-sanchez-candidato-marroqui-agita-crisis-20261126000221-nt.html",
-      "fecha": "2026-11-26T23:47+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Feijóo, a Sánchez: «Haré una auditoría sobre su saqueo al presupuesto de los españoles»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/feijoo-sanchez-hare-auditoria-sobre-saqueo-presupuesto-20261126235940-nt.html",
-      "fecha": "2026-11-26T23:46+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Colau se abre paso con perfil propio en el debate a cuatro del 29-N de RTVE",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694434/colau-abre-paso-perfil-propio-debate-cuatro-29-n-rtve.html",
-      "fecha": "2026-11-26T23:39+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal se encara con el PSOE y orilla al PP",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694438/abascal-encara-psoe-orilla-pp.html",
-      "fecha": "2026-11-26T23:39+00:00",
-      "partidos": [
-        "pp",
-        "psoe",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Sánchez se aferra a Colau para tratar de batir a Feijóo con Abascal en su guion",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/27/6b0881cae85eced65b8b45a2.html",
-      "fecha": "2026-11-26T23:37+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "“Y usted calladita”, tres palabras de Feijóo en el debate a cuatro que darán de qué hablar",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261127/11694436/calladita-tres-palabras-feijoo-debate-daran-hablar.html",
-      "fecha": "2026-11-26T23:35+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "De los «bolsillos de las familias» a las «propuestas asumidas» de Sánchez: las mejores frases de Colau en el debate",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/bolsillos-familias-propuestas-asumidas-sanchez-mejores-frases-20261126233349-nt.html",
-      "fecha": "2026-11-26T23:34+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Feijóo asegura que dimitirá si no gobierna tras las elecciones y Sánchez evita pronunciarse al respecto",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/feijoo-asegura-que-dimitira-si-no-gana-las-elecciones-sanchez-evita-pronunciarse_7066476_0.html",
-      "fecha": "2026-11-26T23:31+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Feijóo pide a los ciudadanos \"votar con memoria\" en las generales y promete \"decencia y gestión\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-feijoo-pide-ciudadanos-votar-memoria-generales-promete-decencia-gestion-20261127003021.html",
-      "fecha": "2026-11-26T23:30+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Colau fija su compromiso político en el minuto de oro del debate del 29-N: \"Me comprometo a escuchar a esa ciudadanía que está en la calle\"",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/colau-compromiso-politico-ciudadania-1qrt_4473783/",
-      "fecha": "2026-11-26T23:29+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "El minuto de oro de Sánchez, Abascal, Colau y Feijóo: así ha sido su último mensaje a los ciudadanos en el debate final de campaña",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/minuto-oro-sanchez-abascal-colau-feijoo-asi-ha-sido-su-ultimo-mensaje-los-ciudadanos-antes-29-n_7066477_0.html",
-      "fecha": "2026-11-26T23:28+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez pide usar el poder del voto para frenar a Feijóo y Abascal, que tienen \"los mismos amos\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-pide-usar-poder-voto-frenar-feijoo-abascal-tienen-mismos-amos-20261127002741.html",
-      "fecha": "2026-11-26T23:27+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "¿Quién ha ganado el debate? Los analistas de EL PAÍS se decantan por Ada Colau",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-ha-ganado-el-debate-los-analistas-de-el-pais-se-decantan-por-ada-colau.html",
-      "fecha": "2026-11-26T23:26+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal habla para los suyos y esquiva el fuego cruzado de los \"112.000 millones\" con la promesa de más gasto social",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/27/6b08bc53fc6c83441e8b45a2.html",
-      "fecha": "2026-11-26T23:25+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Ada Colau le pone las pilas a Sánchez",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/ada-colau-le-pone-pilas-sanchez_129_13697587.html",
-      "fecha": "2026-11-26T23:23+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal cierra el debate reivindicando la prioridad nacional para el 29-N: \"Les pido el voto para que España reconquiste su futuro\"",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/abascal-prioridad-nacional-29-n-1qrt_4473781/",
-      "fecha": "2026-11-26T23:22+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Abascal intenta dar imagen de gobernante, pero insulta a Sánchez y falta el respeto a Colau",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/abascal-espana-ha-llegado-a-un-punto-de-colapso-aqui-no-cabe-nadie-mas.html",
-      "fecha": "2026-11-26T23:17+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez presume de íntegro pero Feijóo y Abascal sacan la \"cloaca\": \"Espero que no mande al clan de los Rochos\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-presume-integro-feijoo-abascal-sacan-cloaca-espero-no-mande-clan-rochos-20261127001535.html",
-      "fecha": "2026-11-26T23:15+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Sánchez enmienda a Sánchez y se redime en el 'reality' del debate a cuatro: choque, \"motosierra\", \"aticazo\" de Ayuso y guiño a Colau",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/27/6b08bbfffdddffd0068b45a3.html",
-      "fecha": "2026-11-26T23:13+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez apela directamente a los electores en su minuto de oro del debate: \"Tú vas a tener más poder que Abascal y Feijóo\"",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/sanchez-minuto-oro-abascal-feijoo-1qrt_4473776/",
-      "fecha": "2026-11-26T23:11+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "La izquierda sale a la ofensiva contra Abascal y Feijóo por los recortes y la violencia machista",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/la-izquierda-sale-a-la-ofensiva-contra-abascal-y-feijoo-por-los-recortes-y-la-violencia-de-genero.html",
-      "fecha": "2026-11-26T23:10+00:00",
-      "partidos": [
-        "pp",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Feijóo vuelve a cuestionar a Sánchez sobre sus primarias: \"No se ponga a bailar ni a escribir una carta de amor, explíquelas\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/feijoo-vuelve-cuestionar-sanchez-sobre-sus-primarias-no-se-ponga-bailar-ni-escribir-una-carta-amor-expliquelas_7066401_0.html",
-      "fecha": "2026-11-26T23:04+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Debate electoral a cuatro, en directo: bloques y última hora de Sánchez, Feijóo, Abascal y Colau",
-      "medio": "OKDiario",
-      "url": "https://okdiario.com/espana/debate-electoral-del-29n-directo-horario-donde-ver-ultima-hora-sanchez-feijoo-abascal-colau-21280256",
-      "fecha": "2026-11-26T23:02+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Santiago Abascal: \"España no puede coorganizar un mundial en Marruecos con Ceuta invadida\"",
-      "medio": "El Confidencial",
-      "url": "https://www.elconfidencial.com/espana/2026-11-27/abascal-ceuta-invadida-marruecos-1qrt_4473771/",
-      "fecha": "2026-11-26T23:01+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Feijóo vuelve a preguntar por las primarias del PSOE y Sánchez responde que las pagaron \"los militantes\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-feijoo-vuelve-preguntar-primarias-psoe-sanchez-responde-pagaron-militantes-20261127000156.html",
-      "fecha": "2026-11-26T23:01+00:00",
-      "partidos": [
-        "pp",
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Feijóo reprocha a Colau que estuvo \"calladita\" con Paiporta y acusa a Sánchez de manipular su expresión al tildarla de machismo",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/feijoo-reprocha-colau-que-estuvo-calladita-con-paiporta-acusa-sanchez-manipular-su-expresion-tildarla-machismo_7066475_0.html",
-      "fecha": "2026-11-26T23:00+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Feijóo promete que dimitirá si no gobierna tras el 29N",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/feijoo-promete-dimitira-si-no-gobierna-29n_1_13697643.html",
-      "fecha": "2026-11-26T22:53+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Sánchez insta a Feijóo a reconocer el resultado del 29N y el líder del PP le reta a renunciar al aforamiento si pierde",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-insta-feijoo-reconocer-resultado-29n-lider-pp-le-reta-renunciar-aforamiento-si-pierde-20261126234957.html",
-      "fecha": "2026-11-26T22:49+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Sánchez y Colau emplazan a Feijóo a exigir la dimisión de Ayuso por la compra del \"aticazo\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-colau-emplazan-feijoo-exigir-dimision-ayuso-compra-aticazo-20261126233703.html",
-      "fecha": "2026-11-26T22:37+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "“Y usted, calladita”: la polémica frase de Feijóo a Colau durante el debate",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/colau-cuestiona-a-feijoo-que-mantenga-a-mazon-aforado-y-el-lider-del-pp-le-contesta-que-estuvo-calladita.html",
-      "fecha": "2026-11-26T22:32+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Sánchez tacha de \"machista\" a Feijóo por decirle a Colau: \"Y usted, calladita\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-feijoo-carga-contra-gestion-sanchez-dana-dirige-colau-usted-calladita-20261126232740.html",
-      "fecha": "2026-11-26T22:27+00:00",
-      "partidos": [
-        "pp",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Mentiras y medias verdades del debate electoral a cuatro entre Sánchez, Feijóo, Abascal y Colau",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/mentiras-y-medias-verdades-del-debate-electoral-a-cuatro-entre-sanchez-feijoo-abascal-y-colau.html",
-      "fecha": "2026-11-26T22:17+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal y Colau protagonizan un momento de tensión en el debate al hablar de vivienda y los fondos: \"Buitre, el que tengo aquí al lado\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/abascal-colau-protagonizan-un-momento-tension-debate-hablar-vivienda-los-fondos-buitre-que-tengo-aqui-lado_7066467_0.html",
-      "fecha": "2026-11-26T22:02+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Críticas en las redes por cómo se ha referido Abascal a Colau durante el debate electoral a cuatro: \"Esta señora...\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/criticas-las-redes-por-como-se-ha-referido-abascal-colau-durante-debate-electoral-cuatro-esta-senora_7066456_0.html",
-      "fecha": "2026-11-26T22:02+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Construcción, alquileres e inmigración: el choque de Sánchez, Feijóo, Abascal y Colau por la vivienda",
-      "medio": "El Diario de Madrid",
-      "url": "https://www.eldiariodemadrid.es/politica/debate-cuatro-vivienda-sanchez-feijoo-colau-abascal/20261126225210148103.html",
-      "fecha": "2026-11-26T21:52+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal llama buitre a Sánchez, Colau le defiende y el presidente replica: \"Los ataques personales, al reality\"",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-abascal-llama-buitre-sanchez-colau-le-defiende-presidente-replica-ataques-personales-reality-20261126224804.html",
-      "fecha": "2026-11-26T21:48+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Abascal, único candidato que no sigue a Colau y no condena la violencia machista en el debate a cuatro",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/abascal-unico-candidato-que-no-sigue-colau-no-condena-violencia-machista-debate-cuatro_7066454_0.html",
-      "fecha": "2026-11-26T21:27+00:00",
-      "partidos": [
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Carlos H. Quero, el rostro joven de Abascal: \"Pedir que vengan más personas es una irresponsabilidad y una traición\"",
-      "medio": "El Mundo",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/26/6b08761be4d4d8261e8b459b.html",
-      "fecha": "2026-11-26T21:03+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Irene Montero, durante el debate a cuatro del 29-N en el que Podemos no está presente: \"¡¿Por qué no le contesta nadie?!\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/irene-montero-sobre-debate-cuatro-no-estara-toda-gente-que-va-huelga-las-manifestaciones-que-quiere-cambio-real_7066448_0.html",
-      "fecha": "2026-11-26T20:46+00:00",
-      "partidos": [
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "El mensaje escondido en la corbata que lleva Pedro Sánchez en el debate a cuatro",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/mensaje-escondido-corbata-con-que-pedro-sanchez-llega-debate-cuatro_7066446_0.html",
-      "fecha": "2026-11-26T20:44+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Sánchez cambia de 'look' tras su comentado traje en el cara a cara y Feijóo mantiene su estilo para el debate a cuatro",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/sanchez-cambia-look-tras-su-comentado-traje-cara-cara-feijoo-mantiene-su-estilo-para-debate-cuatro_7066444_0.html",
-      "fecha": "2026-11-26T20:24+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Nogueras pide concentrar en Junts el voto útil para Catalunya desde Tarragona",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11694416/nogueras-pide-concentrar-junts-voto-util-catalunya-tarragona.html",
-      "fecha": "2026-11-26T20:22+00:00",
-      "partidos": [
-        "junts"
-      ]
-    },
-    {
-      "titulo": "Gritos contra Colau e insultos a Sánchez: así ha sido la llegada de los cuatro candidatos al último gran debate antes del 29N",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/gritos-contra-colau-insultos-sanchez-asi-ha-sido-llegada-los-cuatro-candidatos-ultimo-gran-debate-antes-29n_7066427_0.html",
-      "fecha": "2026-11-26T20:00+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "ERC llama a no entregar la “defensa” de Catalunya al PSC: “No podemos votar a quien administra resignación”",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11694397/erc-llama-entregar-defensa-catalunya-psc-votar-administra-resignacion.html",
-      "fecha": "2026-11-26T19:46+00:00",
-      "partidos": [
-        "erc"
-      ]
-    },
-    {
-      "titulo": "Debate electoral 29-N, en directo | Sánchez da ganador al bloque progresista frente al \"machismo\" y Feijóo dice haber hecho un debate \"leal\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/debate-cuatro-directo-ultima-hora-cara-cara-entre-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-ada-colau_7066328_6.html",
-      "fecha": "2026-11-26T18:55+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Besteiro reivindica al PSOE como «dique de contención» frente a PP y Vox",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/galicia/besteiro-reivindica-psoe-dique-contencion-frente-pp-20261126164517-nt.html",
-      "fecha": "2026-11-26T18:49+00:00",
-      "partidos": [
-        "pp",
-        "psoe",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Montero carga contra la \"izquierda dócil\" del PSOE y Pravia cuestiona la capacidad negociadora de Lastra",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/asturias/noticia-montero-carga-contra-izquierda-docil-psoe-pravia-cuestiona-capacidad-negociadora-lastra-20261126194709.html",
-      "fecha": "2026-11-26T18:47+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Las medidas de Frente Amplio y Ada Colau en materia de inmigración en España: propuestas de su programa electoral para las elecciones generales 29N",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/medidas-frente-amplio-ada-colau-materia-inmigracion-20261123194535-nt.html",
-      "fecha": "2026-11-26T18:46+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Qué propone Santiago Abascal y Vox para la agricultura y la ganadería en España: medidas de su programa electoral para las elecciones generales 29N",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/propone-santiago-abascal-vox-agricultura-ganaderia-espana-20261126190517-nt.html",
-      "fecha": "2026-11-26T18:35+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Las medidas de Vox y Abascal para resolver el problema de la inmigración en España: propuestas de su programa electoral para las elecciones generales en España",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/medidas-vox-abascal-resolver-problema-inmigracion-espana-20261119192934-nt.html",
-      "fecha": "2026-11-26T18:31+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Última hora sobre el último debate electoral con Sánchez, Feijóo, Colau y Abascal",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/ultima-hora-ultimo-debate-electoral-sanchez-feijoo-colau-abascal_6_13696999.html",
-      "fecha": "2026-11-26T18:28+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Qué proponen Frente Amplio y Ada Colau para mejorar la sanidad en España: medidas de su programa electoral para las elecciones generales",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/proponen-frente-amplio-ada-colau-mejorar-sanidad-20261126185722-nt.html",
-      "fecha": "2026-11-26T18:27+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Las propuestas de Ada Colau y el Frente Amplio para la agricultura y la ganadería en España: medidas de su programa electoral para las elecciones generales",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/propuestas-ada-colau-frente-amplio-agricultura-ganaderia-20261126192642-nt.html",
-      "fecha": "2026-11-26T18:27+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Vox denuncia el retraso de las obras del cuartel de Toledo y reclama soluciones para las familias desalojadas",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/vox-denuncia-retraso-obras-cuartel-toledo-reclama-20261126192636-nt.html",
-      "fecha": "2026-11-26T18:26+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Las medidas de Abascal y Vox para mejorar la sanidad en España: programa electoral para las elecciones generales del 29N",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/medidas-abascal-vox-mejorar-sanidad-espana-programa-20261126184743-nt.html",
-      "fecha": "2026-11-26T18:18+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "El divertido momento de Irene Montero con una mujer que no la reconoce y provoca la risa de la líder de Podemos: \"Me parezco, sí\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/divertido-momento-irene-montero-con-una-mujer-que-no-reconoce-provoca-risa-lider-podemos-me-parezco-si_7066385_0.html",
-      "fecha": "2026-11-26T18:00+00:00",
-      "partidos": [
-        "podemos"
-      ]
-    },
-    {
-      "titulo": "La Justicia condena a un concejal de ERC por amenazar a un edil de Ciudadanos: «Acabaré contigo»",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/cataluna/justicia-condena-concejal-erc-amenazar-edil-ciudadanos-20261126185957-nt.html",
-      "fecha": "2026-11-26T17:59+00:00",
-      "partidos": [
-        "erc"
-      ]
-    },
-    {
-      "titulo": "Qué proponen Frente Amplio y Ada Colau para la educación en España: medidas de su programa electoral de las elecciones generales 29N",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/proponen-frente-amplio-ada-colau-educacion-espana-20261126182225-nt.html",
-      "fecha": "2026-11-26T17:52+00:00",
-      "partidos": [
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Las medidas de Vox y Abascal en educación que recoge su programa electoral: propuestas para las elecciones generales 29N",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/medidas-vox-abascal-educacion-recoge-programa-electoral-20261126181225-nt.html",
-      "fecha": "2026-11-26T17:42+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Encuestas elecciones generales 29N: resultados de PSOE, PP, Vox y Frente Amplio y ganador según GAD3, el CIS y otros sondeos",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/encuestas-elecciones-generales-29n-resultados-psoe-pp-vox-frente-amplio-ganador-segundos-20261126050000-nt.html",
-      "fecha": "2026-11-26T17:39+00:00",
-      "partidos": [
-        "pp",
-        "psoe",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Debate electoral a 4, en directo: Sánchez, Feijóo, Abascal y Colau, minuto a minuto",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-debate-electoral-directo-sanchez-feijoo-abascal-colau-minuto-minuto-20261126183629.html",
-      "fecha": "2026-11-26T17:36+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "Vox plantea un recorte “moderado” de 112.000 millones de gasto público",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11694309/vox-plantea-recorte-moderado-112-000-millones-gasto-publico.html",
-      "fecha": "2026-11-26T17:00+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Un misterioso cartel del PSOE oculta a los invitados de su último mitin y las redes bromean: \"¿Te imaginas a Aitana o Rosalía?\"",
-      "medio": "20minutos",
-      "url": "https://www.20minutos.es/nacional/psoe-publica-un-misterioso-cartel-que-oculta-los-invitados-su-ultimo-mitin-campana-madrid_7066348_0.html",
-      "fecha": "2026-11-26T16:51+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Una concejala del PSOE en Murcia, a Vox tras relatar los abusos que sufrió con 13 años: \"Ustedes dirían que se trata de una denuncia falsa\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/murcia/politica/concejala-psoe-murcia-vox-relatar-abusos-sufrio-13-anos-dirian-trata-denuncia-falsa_1_13696589.html",
-      "fecha": "2026-11-26T16:45+00:00",
-      "partidos": [
-        "psoe",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "Vox concreta su tijeretazo al gasto público: 112.000 millones, el doble del gasto anual en Educación",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/economia/vox-concreta-tijeretazo-gasto-publico-112-000-millones-doble-gasto-anual-educacion_1_13696579.html",
-      "fecha": "2026-11-26T16:34+00:00",
-      "partidos": [
-        "vox"
-      ]
-    },
-    {
-      "titulo": "La jueza rechaza investigar si hay vínculos entre Vox y el apaleamiento de un muñeco de Sánchez en Ferraz",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/jueza-rechaza-investigar-si-hay-vinculos-vox-apaleamiento-muneco-sanchez-ferraz_1_13696580.html",
-      "fecha": "2026-11-26T16:17+00:00",
-      "partidos": [
-        "psoe",
-        "vox"
-      ]
-    },
-    {
-      "titulo": "La tertuliana de Canal Extremadura que comparó a Pedro Sánchez con un maltratador: \"Ahora me considero una mujer maltratada\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/extremadura/politica/tertuliana-canal-extremadura-comparo-pedro-sanchez-maltratador-ahora-considero-mujer-maltratada_1_13696422.html",
-      "fecha": "2026-11-26T15:46+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "El juez Manuel Ruiz de Lara publica un vídeo en redes contra el PSOE y Silvia Intxaurrondo y luego lo borra",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/juez-manuel-ruiz-lara-publica-video-redes-psoe-silvia-intxaurrondo-luego-borra_1_13696415.html",
-      "fecha": "2026-11-26T15:42+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Feijóo promete endurecer las penas por agredir a policías y declarar la profesión de riesgo si llega a Moncloa",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-feijoo-promete-endurecer-penas-agredir-policias-declarar-profesion-riesgo-si-llega-moncloa-20261126161956.html",
-      "fecha": "2026-11-26T15:19+00:00",
-      "partidos": [
-        "pp"
-      ]
-    },
-    {
-      "titulo": "Mas también arropará a Nogueras en el mitin final de Junts",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11694201/arropara-nogueras-mitin-final-junts.html",
-      "fecha": "2026-11-26T15:18+00:00",
-      "partidos": [
-        "junts"
-      ]
-    },
-    {
-      "titulo": "Dos años de investigación judicial para un desnudo integral del PSOE sin resultado conocido",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/politica/anos-investigacion-judicial-desnudo-integral-psoe-resultado-conocido_129_13694506.html",
-      "fecha": "2026-11-26T15:10+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "El alcalde de Girona Lluc Salellas (CUP) anuncia que votará a ERC el 29-N para “frenar la involución de PP y Vox”",
-      "medio": "La Vanguardia",
-      "url": "https://www.lavanguardia.com/politica/20261126/11693972/alcalde-girona-lluc-salellas-cup-anuncia-votara-erc-29-n-frenar-involucion-pp-vox.html",
-      "fecha": "2026-11-26T15:06+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "erc"
-      ]
-    },
-    {
-      "titulo": "Jorge Javier invita a Pedro Sánchez a juzgar a Peinado en un nuevo programa: \"No me tires de la lengua\"",
-      "medio": "elDiario.es",
-      "url": "https://www.eldiario.es/rastreador/jorge-javier-invita-pedro-sanchez-juzgar-peinado-nuevo-programa-no-tires-lengua_132_13696049.html",
-      "fecha": "2026-11-26T14:37+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Un juez en activo entra en “campaña” con un vídeo en redes contra el Gobierno, el PSOE y la periodista Silvia Intxaurrondo",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/2026-11-26/un-juez-en-activo-entra-en-campana-con-un-video-en-redes-contra-el-gobierno-el-psoe-y-la-periodista-silvia-intxaurrondo.html",
-      "fecha": "2026-11-26T14:20+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "Sánchez y Colau cerrarán la campaña electoral en Madrid, Feijóo lo hará en Sevilla y Abascal en Valencia",
-      "medio": "Europa Press",
-      "url": "https://www.europapress.es/nacional/noticia-sanchez-colau-cerraran-campana-electoral-madrid-feijoo-hara-sevilla-abascal-valencia-20261126151445.html",
-      "fecha": "2026-11-26T14:14+00:00",
-      "partidos": [
-        "pp",
-        "vox",
-        "sumar"
-      ]
-    },
-    {
-      "titulo": "El examen sorpresa de Jorge Javier a Pedro Sánchez: no sabe cómo se llama la hija de Jesulín y se descarta para ‘Supervivientes’",
-      "medio": "El País",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/el-examen-sorpresa-de-jorge-javier-a-pedro-sanchez-no-sabe-como-se-llama-la-hija-de-jesulin-y-se-descarta-para-supervivientes.html",
-      "fecha": "2026-11-26T14:10+00:00",
-      "partidos": [
-        "psoe"
-      ]
-    },
-    {
-      "titulo": "El PP calentará el cierre de campaña de Feijóo en Sevilla regalando mantas azules al público",
-      "medio": "ABC",
-      "url": "https://www.abc.es/espana/andalucia/pp-calentara-cierre-campana-feijoo-sevilla-regalando-20261126131420-nts.html",
-      "fecha": "2026-11-26T14:08+00:00",
-      "partidos": [
-        "pp"
       ]
     }
   ],
